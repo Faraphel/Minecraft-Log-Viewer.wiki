@@ -1,6 +1,6 @@
 # Base
 
-(screenshot translation is coming)
+(screenshot translation are coming...)
 
 To read a log file, you must first select your game folder:
 
